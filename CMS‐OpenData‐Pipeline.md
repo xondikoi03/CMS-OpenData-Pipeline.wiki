@@ -22,7 +22,7 @@ Our pipeline aims to deliver a much simpler format, the **FunAOD**, which is sim
 
 ### EDAnalyzer: AOD2FunAOD
 
-To extract information from the AOD data format, a module called [EDAnalyzer](https://github.com/phazarik/CMS-OpenData-analysis/blob/main/AOD2FunAOD/src/MasterNTupleMaker.cc) is written that allow read-only acecss to the Event. It is written in C++. The following information is then writes the following information to the FunAOD:
+To extract information from the AOD data format, a module called [EDAnalyzer](https://github.com/xondikoi03/CMS-OpenData-Pipeline/blob/main/AOD2FunAOD/src/MasterNTupleMaker.cc) is written that allow read-only acecss to the Event. It is written in C++. The following information is then writes the following information to the FunAOD:
 
 1. Particle Flow Candidates
 2. Reconstructed Jets
@@ -34,7 +34,7 @@ To extract information from the AOD data format, a module called [EDAnalyzer](ht
 
 ### EDAnalyzer: miniAOD2FunAOD
 
-To extract information from the miniAOD data format, a [EDAnalyzer](https://github.com/phazarik/CMS-OpenData-analysis/blob/main/miniAOD2FunAOD/src/miniNtupleMaker.cc) is written that allow read-only acecss to the Event. It is written in C++. The following information is then writes the following information to the FunAOD:
+To extract information from the miniAOD data format, a [EDAnalyzer](https://github.com/xondikoi03/CMS-OpenData-Pipeline/blob/main/miniAOD2FunAOD/src/miniNtupleMaker.cc) is written that allow read-only acecss to the Event. It is written in C++. The following information is then writes the following information to the FunAOD:
 
 1. Reconstructed Jets
 2. Reconstructed Muons
@@ -45,7 +45,7 @@ To extract information from the miniAOD data format, a [EDAnalyzer](https://gith
 
 ### CMS configuration files
 
-The [CMS configuration files](https://github.com/phazarik/CMS-OpenData-analysis/blob/main/AOD2FunAOD/python/masterntuplemaker_cfg.py) define the EDAnalyzer modules to be loaded, the configurable parameters and the order the events will run. The configuration files are written in Python.
+The [CMS configuration files](https://github.com/xondikoi03/CMS-OpenData-Pipeline/blob/main/AOD2FunAOD/python/masterntuplemaker_cfg.py) define the EDAnalyzer modules to be loaded, the configurable parameters and the order the events will run. The configuration files are written in Python.
 
 <br>
 

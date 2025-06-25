@@ -3,16 +3,16 @@ Welcome to the CMS-OpenData-Pipeline Wiki! This is a step-by-step guide to help 
 <h2 align="left"> Getting Started</h2>
 
 Before you start using the CMS-OpenData-Pipeline to make **FunAODs**:
-- Take a look at the [requirements](https://github.com/phazarik/CMS-OpenData-analysis/wiki/CMS%E2%80%90OpenData%E2%80%90Pipeline#-requirements-for-the-pipeline-setup-)
-- Take a tour through setting up docker containers in [Setup and Installation](https://github.com/phazarik/CMS-OpenData-analysis/wiki/Setup-and-Installation)
-- Also take a look at the [example](https://github.com/phazarik/CMS-OpenData-analysis/wiki/Usage-and-Application#example---plotting-the-mumu--invariant-mass) plotting $\mu^{+}\mu^{-}$ invariant mass. 
+- Take a look at the [requirements](https://github.com/xondikoi03/CMS-OpenData-Pipeline/wiki/CMS%E2%80%90OpenData%E2%80%90Pipeline#-requirements-for-the-pipeline-setup-)
+- Take a tour through setting up docker containers in [Setup and Installation](https://github.com/xondikoi03/CMS-OpenData-Pipeline/wiki/Setup-and-Installation)
+- Also take a look at the [example](https://github.com/xondikoi03/CMS-OpenData-Pipeline/wiki/Usage-and-Application#example---plotting-the-mumu--invariant-mass) plotting $\mu^{+}\mu^{-}$ invariant mass. 
  
 <h2 align="left"> Advanced Topics </h2> 
 
-- If you want to learn more about the CMS-OpenData-Pipeline, look more into the [Design](https://github.com/phazarik/CMS-OpenData-analysis/wiki/CMS%E2%80%90OpenData%E2%80%90Pipeline#design) section.
-- A more detailed [manual](https://github.com/phazarik/CMS-OpenData-analysis/blob/main/Manual.pdf) about how to work with Run 1 AOD data is available.
+- If you want to learn more about the CMS-OpenData-Pipeline, look more into the [Design](https://github.com/xondikoi03/CMS-OpenData-Pipeline/wiki/CMS%E2%80%90OpenData%E2%80%90Pipeline#design) section.
+- A more detailed [manual](https://github.com/xondikoi03/CMS-OpenData-Pipeline/blob/main/Manual.pdf) about how to work with Run 1 AOD data is available.
 - To learn about CMS Open Data visit the CERN Open Data [website](https://opendata.cern.ch/)
-- Visit the [FAQ](https://github.com/phazarik/CMS-OpenData-analysis/wiki/Frequently-Asked-Questions-%E2%80%90-FAQ)
+- Visit the [FAQ](https://github.com/xondikoi03/CMS-OpenData-Pipeline/wiki/Frequently-Asked-Questions-%E2%80%90-FAQ)
 
 <h2 align="left"> Help us out! </h2>
 

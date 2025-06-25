@@ -10,7 +10,7 @@ The CMS-OpenData-Pipeline has certain requirements:
 
 [Docker](https://www.docker.com/) is a container tool that provides the user with a snapshot of a specific CMSSW version to work on your local machine without the requirement for lxplus or a CERN account. For **Run 1**, the docker container containing the `CMSSW_5_3_32` needs to be installed and for **Run 2**, the docker container containing the `CMSSW_7_6_7` needs to be installed.  
 
-This guide shall discuss how to set up the docker container for `CMSSW_5_3_32` and `CMSSW_7_6_7`. For installing the Docker engine in your local machine, a more thorough guide can be found in the [manual](https://github.com/phazarik/CMS-OpenData-analysis/blob/main/Manual.pdf) or visit the Docker [website](https://docs.docker.com/engine/install/).
+This guide shall discuss how to set up the docker container for `CMSSW_5_3_32` and `CMSSW_7_6_7`. For installing the Docker engine in your local machine, a more thorough guide can be found in the [manual](https://github.com/xondikoi03/CMS-OpenData-Pipeline/blob/main/Manual.pdf) or visit the Docker [website](https://docs.docker.com/engine/install/).
 
 <h2 align="left"> Setting up the Docker container: CMSSW_5_3_32 </h2>
 
